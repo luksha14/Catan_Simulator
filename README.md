@@ -64,10 +64,12 @@ It combines **map generation**, **simulation of resource yields**, and a **bot p
    - Watch as the bot builds roads, settlements, and cities automatically until it reaches the goal.  
    - Detailed statistics and histograms summarize the game.
 
-In addition to map generation and simulations, the project also supports an automatic placement of the best starting settlements for 4 players.
-    - Placements follow the official Catan rules, especially the distance rule (no adjacent settlements).
-    - Players are assigned starting spots based on statistical probabilities of resource yields.
-    - The system then calculates how much each player’s settlements produced during the simulation, giving a clear overview of their potential advantage.
+In addition to map generation and simulations, the project also supports an **automatic placement of the best starting settlements for 4 players**:
+
+- Placements follow the official Catan rules, especially the **distance rule** (no adjacent settlements).  
+- Players are assigned starting spots based on **statistical probabilities** of resource yields.  
+- The system then calculates how much each player’s settlements produced during the simulation, giving a clear overview of their potential advantage.
+
 
 ---
 
